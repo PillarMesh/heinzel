@@ -11,7 +11,7 @@ classifiers = [
   "Operating System :: POSIX",
 ]
 dependencies = [
-  "httpx>=0.28,<1",
+  "httpx>=0.29.0,<1",
   "heinzel-contract-model",
   "heinzel-dbt-adapter",
   "heinzel-provider-sdk",
